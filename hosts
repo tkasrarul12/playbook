@@ -1,5 +1,5 @@
 [netligent]
-server1 ansible_host=54.146.224.134
+server1 ansible_host=54.234.228.179
 
 [all:vars]
 ansible_python_interpreter=/usr/bin/python3
